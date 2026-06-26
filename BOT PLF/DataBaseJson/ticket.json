@@ -1,0 +1,1897 @@
+{
+    "1348002696116047872": {
+        "nmfunc": "Testee",
+        "idmsglogs": "1348002696661172254",
+        "dono": "1337522418826084485",
+        "assumidostatus": false,
+        "assumido": true
+    },
+    "1348017463807447149": {
+        "nmfunc": "Testee",
+        "idmsglogs": "1348017464319017033",
+        "dono": "1337522418826084485",
+        "assumidostatus": false
+    },
+    "1421279412619313193": {
+        "nmfunc": "teste do ticket",
+        "idmsglogs": "1421279413970014328",
+        "dono": "1324477676483907628",
+        "assumidostatus": false,
+        "chat": [
+            {
+                "role": "user",
+                "content": "oi"
+            }
+        ]
+    },
+    "1474997906544267326": {
+        "nmfunc": "TESTEEEEEEEEEEEEEEE",
+        "seq": 1,
+        "emoji": "👑"
+    },
+    "1475028250160926917": {
+        "nmfunc": "teste do ticket",
+        "seq": 13,
+        "emoji": "💝"
+    },
+    "1475028334256590994": {
+        "nmfunc": "teste do ticket",
+        "seq": 14,
+        "emoji": "💝"
+    },
+    "1475034642313904138": {
+        "nmfunc": "TESTEEEEEEEEEEEEEEE",
+        "seq": 6,
+        "emoji": "👑"
+    },
+    "1475034750115778571": {
+        "nmfunc": "TESTEEEEEEEEEEEEEEE",
+        "seq": 7,
+        "emoji": "👑"
+    },
+    "1475038620594339871": {
+        "nmfunc": "teste do ticket",
+        "seq": 18,
+        "emoji": "💝",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1475038895514194010": {
+        "nmfunc": "teste do ticket",
+        "seq": 19,
+        "emoji": "💝",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1475124321230917854": {
+        "nmfunc": "TESTEEEEEEEEEEEEEEE",
+        "seq": 11,
+        "emoji": "👑",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1475124800086216804": {
+        "nmfunc": "TESTEEEEEEEEEEEEEEE",
+        "seq": 12,
+        "emoji": "👑",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1475126557553983723": {
+        "nmfunc": "TESTEEEEEEEEEEEEEEE",
+        "seq": 13,
+        "emoji": "👑",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1475127082697883700": {
+        "nmfunc": "teste do ticket",
+        "seq": 20,
+        "emoji": "💝",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1475127568788230305": {
+        "nmfunc": "teste do ticket",
+        "seq": 21,
+        "emoji": "💝",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1475152203294707924": {
+        "nmfunc": "teste do ticket",
+        "seq": 22,
+        "emoji": "💝",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1475153040745955451": {
+        "nmfunc": "teste do ticket",
+        "seq": 23,
+        "emoji": "💝",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1477919135307665490": {
+        "nmfunc": "modalAlterarNomeBot",
+        "seq": 1,
+        "emoji": "🎫",
+        "idmsglogs": "1477919136733466684"
+    },
+    "1477920265555148863": {
+        "nmfunc": "modalAlterarAvatarBot",
+        "seq": 1,
+        "emoji": "🎫",
+        "idmsglogs": "1477920267593584670",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1478611986219663500": {
+        "nmfunc": "elite",
+        "seq": 13,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1478611987004002385",
+        "dono": "774026998116253717",
+        "assumidostatus": false
+    },
+    "1478640156956299448": {
+        "nmfunc": "set",
+        "seq": 13,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478640158462181488",
+        "dono": "1239413394864607294",
+        "assumidostatus": false
+    },
+    "1478644054454571082": {
+        "nmfunc": "elite",
+        "seq": 14,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1478644056275026103",
+        "dono": "1279661122118750209",
+        "assumidostatus": false
+    },
+    "1478650113823080523": {
+        "nmfunc": "set",
+        "seq": 14,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478650115030913055",
+        "dono": "355470593627389952",
+        "assumidostatus": false
+    },
+    "1478650213911625780": {
+        "nmfunc": "set",
+        "seq": 15,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478650215371112501",
+        "dono": "1330345030568771705",
+        "assumidostatus": false
+    },
+    "1478651780190699520": {
+        "nmfunc": "set",
+        "seq": 16,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478651781901713409",
+        "dono": "1052035720983883847",
+        "assumidostatus": false
+    },
+    "1478664345234968650": {
+        "nmfunc": "set",
+        "seq": 17,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478664346363236567",
+        "dono": "1322483479098687499",
+        "assumidostatus": false
+    },
+    "1478722154781610116": {
+        "nmfunc": "set",
+        "seq": 21,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478722157277220894",
+        "dono": "960704705892327448",
+        "assumidostatus": false
+    },
+    "1478747407591276594": {
+        "nmfunc": "set",
+        "seq": 23,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478747409164275753",
+        "dono": "647856289371652096",
+        "assumidostatus": false
+    },
+    "1478782578080092292": {
+        "nmfunc": "set",
+        "seq": 28,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478782579816665088",
+        "dono": "1447890646974337097",
+        "assumidostatus": false
+    },
+    "1478800642704277574": {
+        "nmfunc": "elite",
+        "seq": 19,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1478800645325848587",
+        "dono": "1249849480300199936",
+        "assumidostatus": false
+    },
+    "1478811039972720652": {
+        "nmfunc": "set",
+        "seq": 39,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478811042011414592",
+        "dono": "1198628142017949777",
+        "assumidostatus": false
+    },
+    "1478848427243737192": {
+        "nmfunc": "set",
+        "seq": 51,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478848429168787477",
+        "dono": "1140774402011693067",
+        "assumidostatus": false
+    },
+    "1478852818302664815": {
+        "nmfunc": "set",
+        "seq": 53,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1478852820395626868",
+        "dono": "466408910845116418",
+        "assumidostatus": false
+    },
+    "1478871935424135170": {
+        "nmfunc": "elite",
+        "seq": 20,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1478871937034879007",
+        "dono": "664212636648603691",
+        "assumidostatus": false
+    },
+    "1478877497994248425": {
+        "nmfunc": "elite",
+        "seq": 21,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1478877500183679188",
+        "dono": "1403727121658019982",
+        "assumidostatus": false
+    },
+    "1478962059033968795": {
+        "nmfunc": "elite",
+        "seq": 25,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1478962067846201574",
+        "dono": "1175772813978763275",
+        "assumidostatus": false
+    },
+    "1479163971008204951": {
+        "nmfunc": "set",
+        "seq": 115,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1479163976142028916",
+        "dono": "1336822858718117892",
+        "assumidostatus": true,
+        "assumido": "[Resp. R] REBELDE F8 218699"
+    },
+    "1479166912226136228": {
+        "nmfunc": "set",
+        "seq": 118,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1479166920354697328",
+        "dono": "431128326661472277",
+        "assumidostatus": true,
+        "assumido": "[Resp. R] REBELDE F8 218699"
+    },
+    "1479170775553544222": {
+        "nmfunc": "set",
+        "seq": 119,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1479170781073113138",
+        "dono": "668569168639164456",
+        "assumidostatus": true,
+        "assumido": "[Resp. R] REBELDE F8 218699"
+    },
+    "1479176488480936237": {
+        "nmfunc": "set",
+        "seq": 120,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1479176498626953370",
+        "dono": "1070824430747533332",
+        "assumidostatus": true,
+        "assumido": "[Resp. R] REBELDE F8 218699"
+    },
+    "1479181770363768922": {
+        "nmfunc": "set",
+        "seq": 121,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1479181777321857024",
+        "dono": "968294845795934249",
+        "assumidostatus": true,
+        "assumido": "[Resp. R] REBELDE F8 218699"
+    },
+    "1479181781864546488": {
+        "nmfunc": "set",
+        "seq": 122,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1479181848574824499",
+        "dono": "968294845795934249",
+        "assumidostatus": true,
+        "assumido": "[Resp. R] REBELDE F8 218699"
+    },
+    "1479265121527136268": {
+        "nmfunc": "elite",
+        "seq": 32,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1479265128099872788",
+        "dono": "1311086359074701322",
+        "assumidostatus": false
+    },
+    "1479324337814114439": {
+        "nmfunc": "set",
+        "seq": 166,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1479324391635681290",
+        "dono": "1452095126473019495",
+        "assumidostatus": true,
+        "assumido": "[Resp. R] REBELDE F8 218699"
+    },
+    "1479584036115452127": {
+        "nmfunc": "elite",
+        "seq": 36,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1479584039693324381",
+        "dono": "1169739783719886922",
+        "assumidostatus": false
+    },
+    "1479657708344049785": {
+        "nmfunc": "set",
+        "seq": 244,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1479657773263356097",
+        "dono": "1118031009628291184",
+        "assumidostatus": true,
+        "assumido": "Kind weB 👑"
+    },
+    "1480060281563385947": {
+        "nmfunc": "elite",
+        "seq": 47,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1480060284235284681",
+        "dono": "617165373287956501",
+        "assumidostatus": false
+    },
+    "1480078466329219152": {
+        "nmfunc": "elite",
+        "seq": 48,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1480078470728913037",
+        "dono": "1368547449693536316",
+        "assumidostatus": false
+    },
+    "1480109465549410314": {
+        "nmfunc": "elite",
+        "seq": 49,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1480109468200079462",
+        "dono": "1316854153556918302",
+        "assumidostatus": false
+    },
+    "1480206520280158370": {
+        "nmfunc": "elite",
+        "seq": 50,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1480206523186544793",
+        "dono": "1458556620945752144",
+        "assumidostatus": false
+    },
+    "1480681338406306057": {
+        "nmfunc": "set",
+        "seq": 536,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1480681353543553094",
+        "dono": "1224455837519450277",
+        "assumidostatus": false
+    },
+    "1480732233097543753": {
+        "nmfunc": "elite",
+        "seq": 63,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1480732237266813070",
+        "dono": "1343704803540471818",
+        "assumidostatus": false
+    },
+    "1481017443458744380": {
+        "nmfunc": "elite",
+        "seq": 65,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481017447740870849",
+        "dono": "1324891641063936040",
+        "assumidostatus": false
+    },
+    "1481045032101220557": {
+        "nmfunc": "elite",
+        "seq": 69,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481045036110975179",
+        "dono": "1351755002439401553",
+        "assumidostatus": false
+    },
+    "1481103119755645100": {
+        "nmfunc": "set",
+        "seq": 624,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1481103186428297367"
+    },
+    "1481316296233586718": {
+        "nmfunc": "elite",
+        "seq": 73,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481316300881137838",
+        "dono": "705212319210274836",
+        "assumidostatus": false
+    },
+    "1481455215961047251": {
+        "nmfunc": "elite",
+        "seq": 77,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481455220117475378",
+        "dono": "1023258110548258940",
+        "assumidostatus": false
+    },
+    "1481493705637498942": {
+        "nmfunc": "elite",
+        "seq": 81,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481493709252989089",
+        "dono": "1480358531705077794",
+        "assumidostatus": false
+    },
+    "1481675040847040512": {
+        "nmfunc": "elite",
+        "seq": 82,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481675044504473640",
+        "dono": "1315011742560026627",
+        "assumidostatus": false
+    },
+    "1481675052671041566": {
+        "nmfunc": "elite",
+        "seq": 83,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481675057255284788",
+        "dono": "1315011742560026627",
+        "assumidostatus": false
+    },
+    "1481675056630202398": {
+        "nmfunc": "elite",
+        "seq": 84,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481675106865516628",
+        "dono": "451083101171351563",
+        "assumidostatus": false
+    },
+    "1481680087198859346": {
+        "nmfunc": "Solicitar Up",
+        "seq": 20,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false
+    },
+    "1481695225771593848": {
+        "nmfunc": "elite",
+        "seq": 85,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481695228988494007",
+        "dono": "1394778752965283970",
+        "assumidostatus": false
+    },
+    "1481742696354676846": {
+        "nmfunc": "elite",
+        "seq": 86,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1481742700880466000",
+        "dono": "1421693581235851314",
+        "assumidostatus": false
+    },
+    "1482060028155531458": {
+        "nmfunc": "elite",
+        "seq": 88,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1482060032966393917",
+        "dono": "1148019029437591582",
+        "assumidostatus": false
+    },
+    "1482132509725823176": {
+        "nmfunc": "elite",
+        "seq": 90,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1482132518080876696",
+        "dono": "898964200284639292",
+        "assumidostatus": false
+    },
+    "1482132623986790622": {
+        "nmfunc": "elite",
+        "seq": 93,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1482132627824574678",
+        "dono": "721506283848728757",
+        "assumidostatus": false
+    },
+    "1482525308862074961": {
+        "nmfunc": "elite",
+        "seq": 104,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1482525312989397094",
+        "dono": "1450521998634520606",
+        "assumidostatus": false
+    },
+    "1482544220303659141": {
+        "nmfunc": "elite",
+        "seq": 105,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1482544224405553343",
+        "dono": "1408135583825395752",
+        "assumidostatus": false
+    },
+    "1482547013588353114": {
+        "nmfunc": "elite",
+        "seq": 106,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1482547017237397796",
+        "dono": "1294408543058923523",
+        "assumidostatus": false
+    },
+    "1482822576383459399": {
+        "nmfunc": "elite",
+        "seq": 110,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1482822580552466473",
+        "dono": "1164399631518683196",
+        "assumidostatus": false
+    },
+    "1483017780654768149": {
+        "nmfunc": "elite",
+        "seq": 113,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1483017785217908767",
+        "dono": "1083441480410071152",
+        "assumidostatus": false
+    },
+    "1483136343612719218": {
+        "nmfunc": "elite",
+        "seq": 114,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1483136348822175837",
+        "dono": "988233230752817162",
+        "assumidostatus": false
+    },
+    "1483138607895281755": {
+        "nmfunc": "elite",
+        "seq": 115,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1483138612420939867",
+        "dono": "1468584154689179730",
+        "assumidostatus": false
+    },
+    "1483291601408229397": {
+        "nmfunc": "elite",
+        "seq": 117,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1483291605514584236",
+        "dono": "1245550214220091392",
+        "assumidostatus": false
+    },
+    "1483561965124190309": {
+        "nmfunc": "elite",
+        "seq": 118,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1483561969125560433",
+        "dono": "1336862327483400232",
+        "assumidostatus": false
+    },
+    "1483625040451993611": {
+        "nmfunc": "elite",
+        "seq": 119,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1483625044729921547",
+        "dono": "677539636213710878",
+        "assumidostatus": false
+    },
+    "1483968187400851547": {
+        "nmfunc": "elite",
+        "seq": 123,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1483968194816512090",
+        "dono": "1328606335582867467",
+        "assumidostatus": false
+    },
+    "1484330446845116487": {
+        "nmfunc": "set",
+        "seq": 1102,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1484330461844082828",
+        "dono": "1301610981964910635",
+        "assumidostatus": false
+    },
+    "1484397809418637462": {
+        "nmfunc": "elite",
+        "seq": 130,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1484397814774763603",
+        "dono": "1023426377921339403",
+        "assumidostatus": false
+    },
+    "1484528281570250893": {
+        "nmfunc": "elite",
+        "seq": 132,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1484528286544695518",
+        "dono": "1374513695547199569",
+        "assumidostatus": false
+    },
+    "1484654178113683586": {
+        "nmfunc": "elite",
+        "seq": 136,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1484654183566151732",
+        "dono": "1011581599562866788",
+        "assumidostatus": false
+    },
+    "1484656719714979924": {
+        "nmfunc": "elite",
+        "seq": 138,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1484656728342528000",
+        "dono": "1242876309395476532",
+        "assumidostatus": false
+    },
+    "1484661939794612286": {
+        "nmfunc": "elite",
+        "seq": 141,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1484661945276825630",
+        "dono": "1302314602243166291",
+        "assumidostatus": false
+    },
+    "1484662078106243257": {
+        "nmfunc": "elite",
+        "seq": 143,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1484662082514321528",
+        "dono": "1363314691560177725",
+        "assumidostatus": false
+    },
+    "1484664883084525608": {
+        "nmfunc": "elite",
+        "seq": 144,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1484664886741958788",
+        "dono": "972870451565064272",
+        "assumidostatus": false
+    },
+    "1484664950336127028": {
+        "nmfunc": "elite",
+        "seq": 145,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1484664953939169433",
+        "dono": "1306441009240211492",
+        "assumidostatus": false
+    },
+    "1485067546242580490": {
+        "nmfunc": "elite",
+        "seq": 148,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485067550835343453",
+        "dono": "824253751182229506",
+        "assumidostatus": false
+    },
+    "1485127466421850322": {
+        "nmfunc": "elite",
+        "seq": 153,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485127470779732041",
+        "dono": "1024014694253592626",
+        "assumidostatus": false
+    },
+    "1485304633131008050": {
+        "nmfunc": "elite",
+        "seq": 155,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485304637190832168",
+        "dono": "1176192425996324914",
+        "assumidostatus": false
+    },
+    "1485438326616887297": {
+        "nmfunc": "elite",
+        "seq": 160,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485438331419365436",
+        "dono": "1297663028749144108",
+        "assumidostatus": false
+    },
+    "1485439944418791534": {
+        "nmfunc": "elite",
+        "seq": 161,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485439947623104594",
+        "dono": "1318770952628080720",
+        "assumidostatus": false
+    },
+    "1485444172956827793": {
+        "nmfunc": "elite",
+        "seq": 162,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485444178652434703",
+        "dono": "1374145599527587910",
+        "assumidostatus": false
+    },
+    "1485709766117429314": {
+        "nmfunc": "elite",
+        "seq": 163,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485709770949398679",
+        "dono": "543479476059766794",
+        "assumidostatus": false
+    },
+    "1485781173308362874": {
+        "nmfunc": "elite",
+        "seq": 165,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485781176764338176",
+        "dono": "442030265108529177",
+        "assumidostatus": false
+    },
+    "1485831914630676490": {
+        "nmfunc": "elite",
+        "seq": 168,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485831923535446076",
+        "dono": "545721915277443072",
+        "assumidostatus": false
+    },
+    "1485981399826694144": {
+        "nmfunc": "elite",
+        "seq": 171,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485981447545159692",
+        "dono": "1333001465488216118",
+        "assumidostatus": false
+    },
+    "1485981415312195767": {
+        "nmfunc": "elite",
+        "seq": 173,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485981450745413712",
+        "dono": "1296748349583790100",
+        "assumidostatus": false
+    },
+    "1485981966988873768": {
+        "nmfunc": "elite",
+        "seq": 174,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485981971816382544",
+        "dono": "439560452381343747",
+        "assumidostatus": false
+    },
+    "1485999846996447343": {
+        "nmfunc": "elite",
+        "seq": 175,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1485999851194810528",
+        "dono": "701148227445194882",
+        "assumidostatus": false
+    },
+    "1486099050045636739": {
+        "nmfunc": "elite",
+        "seq": 176,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1486099055443443875",
+        "dono": "1466504680895938763",
+        "assumidostatus": false
+    },
+    "1486121750608740463": {
+        "nmfunc": "elite",
+        "seq": 177,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1486121755914534953",
+        "dono": "1228266108394537010",
+        "assumidostatus": false
+    },
+    "1486150283557077143": {
+        "assumido": "Dakota weB 🎀",
+        "assumidostatus": true
+    },
+    "1486326454554722304": {
+        "nmfunc": "Solicitar Up",
+        "seq": 48,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1486326457515905104",
+        "dono": "1099482407398297681",
+        "assumidostatus": true,
+        "assumido": "KxD weB"
+    },
+    "1486328848608923649": {
+        "nmfunc": "elite",
+        "seq": 184,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1486328852719341621",
+        "dono": "1349180731905015870",
+        "assumidostatus": false
+    },
+    "1486362464718164231": {
+        "nmfunc": "elite",
+        "seq": 186,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1486362470741180559",
+        "dono": "904930775667974196",
+        "assumidostatus": false
+    },
+    "1486379360905855096": {
+        "nmfunc": "elite",
+        "seq": 187,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1486379376042840186",
+        "dono": "354070873881444362",
+        "assumidostatus": false
+    },
+    "1486412622097027113": {
+        "nmfunc": "elite",
+        "seq": 188,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1486412626144526366",
+        "dono": "1104480755528257737",
+        "assumidostatus": false
+    },
+    "1486441759025270834": {
+        "nmfunc": "set",
+        "seq": 1331,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1486441766373822624",
+        "dono": "632017573247975444",
+        "assumidostatus": false
+    },
+    "1486445670469599354": {
+        "nmfunc": "set",
+        "seq": 1332,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1486445682544869427",
+        "dono": "850527216982687744",
+        "assumidostatus": true,
+        "assumido": "#𝙋𝙅𝙇_𝙂𝙎"
+    },
+    "1486916210833494016": {
+        "nmfunc": "set",
+        "seq": 1333,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1486916218655866930",
+        "dono": "355470593627389952",
+        "assumidostatus": false
+    },
+    "1487214232838737970": {
+        "nmfunc": "elite",
+        "seq": 194,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1487214236571537488",
+        "dono": "883392891161026560",
+        "assumidostatus": false
+    },
+    "1487291819132719144": {
+        "nmfunc": "elite",
+        "seq": 201,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1487291822391693323",
+        "dono": "732766097635540994",
+        "assumidostatus": false
+    },
+    "1487373544689107065": {
+        "nmfunc": "elite",
+        "seq": 202,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1487373549168627722",
+        "dono": "406997777084710945",
+        "assumidostatus": false
+    },
+    "1487502862664732786": {
+        "nmfunc": "elite",
+        "seq": 204,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1487502866506715217",
+        "dono": "1027218357822439465",
+        "assumidostatus": false
+    },
+    "1487502922882355212": {
+        "nmfunc": "elite",
+        "seq": 205,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1487502927244562452",
+        "dono": "255821973395865610",
+        "assumidostatus": false
+    },
+    "1487583328478560358": {
+        "nmfunc": "elite",
+        "seq": 208,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1487583332526198925",
+        "dono": "1352665936406122617",
+        "assumidostatus": false
+    },
+    "1487609164359270471": {
+        "nmfunc": "elite",
+        "seq": 209,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1487609168440463561",
+        "dono": "912133250753900605",
+        "assumidostatus": false
+    },
+    "1487671067094028329": {
+        "nmfunc": "elite",
+        "seq": 214,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1487671070923165866",
+        "dono": "1476126287046250548",
+        "assumidostatus": false
+    },
+    "1488280036032381170": {
+        "nmfunc": "elite",
+        "seq": 221,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1488280039882752211",
+        "dono": "1442568356866818229",
+        "assumidostatus": false
+    },
+    "1488700867124269207": {
+        "nmfunc": "elite",
+        "seq": 234,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1488700870010081342",
+        "dono": "1099888244142899292",
+        "assumidostatus": false
+    },
+    "1488743609896407092": {
+        "nmfunc": "elite",
+        "seq": 237,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1488743613226549279",
+        "dono": "1170888892065521764",
+        "assumidostatus": false
+    },
+    "1488746541375029368": {
+        "nmfunc": "elite",
+        "seq": 238,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1488746545108226161",
+        "dono": "1486122421496057918",
+        "assumidostatus": false
+    },
+    "1488766323285819392": {
+        "nmfunc": "elite",
+        "seq": 239,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1488766327228334194",
+        "dono": "859828200812707904",
+        "assumidostatus": false
+    },
+    "1488924992585339141": {
+        "nmfunc": "elite",
+        "seq": 240,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1488924996439900472",
+        "dono": "367434513070161921",
+        "assumidostatus": false
+    },
+    "1489211553273085952": {
+        "nmfunc": "elite",
+        "seq": 244,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1489211558776012830",
+        "dono": "1266008616058748979",
+        "assumidostatus": false
+    },
+    "1489387759054487723": {
+        "nmfunc": "elite",
+        "seq": 248,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1489387763731136534",
+        "dono": "1281930018317930589",
+        "assumidostatus": false
+    },
+    "1489461576124600531": {
+        "nmfunc": "set",
+        "seq": 1636,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1489461583871737989",
+        "dono": "1163160504429183077",
+        "assumidostatus": false
+    },
+    "1489462831240712274": {
+        "nmfunc": "set",
+        "seq": 1637,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1489462840619307018",
+        "dono": "718608505145131031",
+        "assumidostatus": false
+    },
+    "1491951452132999178": {
+        "nmfunc": "set",
+        "seq": 1651,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1491951471359430746",
+        "dono": "386646967708549121",
+        "assumidostatus": false
+    },
+    "1491975818623062200": {
+        "nmfunc": "set",
+        "seq": 1656,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1491975835270516788",
+        "dono": "1281957579219796072",
+        "assumidostatus": false
+    },
+    "1491976957750018210": {
+        "nmfunc": "set",
+        "seq": 1657,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1491976975701639361",
+        "dono": "1477377247496245280",
+        "assumidostatus": false
+    },
+    "1491976978457169930": {
+        "nmfunc": "set",
+        "seq": 1658,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1491977045880602776",
+        "dono": "1477377247496245280",
+        "assumidostatus": false
+    },
+    "1491992124655407285": {
+        "nmfunc": "set",
+        "seq": 1660,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1491992142284062821",
+        "dono": "355470593627389952",
+        "assumidostatus": false
+    },
+    "1493372180426264657": {
+        "nmfunc": "elite",
+        "seq": 316,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1493372185442779317",
+        "dono": "1187883400435081250",
+        "assumidostatus": false
+    },
+    "1493724638780588072": {
+        "nmfunc": "elite",
+        "seq": 328,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1493724642643542260",
+        "dono": "664644776317943808",
+        "assumidostatus": false
+    },
+    "1493989514857943273": {
+        "nmfunc": "elite",
+        "seq": 336,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1493989520545288346",
+        "dono": "357923904003506183",
+        "assumidostatus": false
+    },
+    "1494667131793575996": {
+        "nmfunc": "elite",
+        "seq": 347,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1494667136117772299",
+        "dono": "1383227104694374453",
+        "assumidostatus": false
+    },
+    "1495087437955862558": {
+        "nmfunc": "set",
+        "seq": 2076,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1495087505392009338",
+        "dono": "790541815182000169",
+        "assumidostatus": false
+    },
+    "1495107897603133761": {
+        "nmfunc": "Solicitar Up",
+        "seq": 92,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1495107904020414586",
+        "dono": "1401417558640558246",
+        "assumidostatus": false
+    },
+    "1495108162184024377": {
+        "nmfunc": "elite",
+        "seq": 362,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1495108167191892141",
+        "dono": "935559216876355654",
+        "assumidostatus": false
+    },
+    "1495112440197677056": {
+        "nmfunc": "Solicitar Up",
+        "seq": 94,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1495112445830758471",
+        "dono": "1344420541037154324",
+        "assumidostatus": false
+    },
+    "1495207119689879713": {
+        "nmfunc": "elite",
+        "seq": 364,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1495207132847673365",
+        "dono": "592812508641755161",
+        "assumidostatus": false
+    },
+    "1495207197054079129": {
+        "nmfunc": "Solicitar Up",
+        "seq": 95,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1495207200598134815",
+        "dono": "1464387623522009390",
+        "assumidostatus": false
+    },
+    "1495952708153376799": {
+        "nmfunc": "elite",
+        "seq": 377,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1495952714742366270",
+        "dono": "992523773574119465",
+        "assumidostatus": false
+    },
+    "1496382784896503918": {
+        "nmfunc": "elite",
+        "seq": 390,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1496382789061312633",
+        "dono": "1490421960201470023",
+        "assumidostatus": false
+    },
+    "1496562303397527612": {
+        "nmfunc": "elite",
+        "seq": 392,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1496562309231935620",
+        "dono": "1464387623522009390",
+        "assumidostatus": false
+    },
+    "1497440765125591151": {
+        "nmfunc": "elite",
+        "seq": 406,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1497440772558028882",
+        "dono": "884267628284231731",
+        "assumidostatus": false
+    },
+    "1497447171732144238": {
+        "nmfunc": "elite",
+        "seq": 407,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1497447176949989387",
+        "dono": "713835587421077556",
+        "assumidostatus": false
+    },
+    "1497868750370639932": {
+        "nmfunc": "elite",
+        "seq": 416,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1497868755236290623",
+        "dono": "461217762430287893",
+        "assumidostatus": false
+    },
+    "1498494780412530768": {
+        "nmfunc": "elite",
+        "seq": 421,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1498494784053186681",
+        "dono": "1177031448323170354",
+        "assumidostatus": false
+    },
+    "1499798058261544990": {
+        "nmfunc": "elite",
+        "seq": 451,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1499798064037363805",
+        "dono": "756299971845816320",
+        "assumidostatus": false
+    },
+    "1499855571913015326": {
+        "nmfunc": "Suporte",
+        "seq": 70,
+        "emoji": "📞",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1499855575343956029",
+        "dono": "1317067227358429255",
+        "assumidostatus": true,
+        "assumido": "Ana"
+    },
+    "1500642598715654285": {
+        "nmfunc": "elite",
+        "seq": 488,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1500642603035525251",
+        "dono": "445561626779713537",
+        "assumidostatus": false
+    },
+    "1501043228357693542": {
+        "nmfunc": "Solicitar Up",
+        "seq": 125,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1501043231922716684",
+        "dono": "762833390482227201",
+        "assumidostatus": false
+    },
+    "1501057915363266692": {
+        "nmfunc": "elite",
+        "seq": 498,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1501057921239486517",
+        "dono": "1065151531726413895",
+        "assumidostatus": false
+    },
+    "1501690315806081114": {
+        "nmfunc": "elite",
+        "seq": 505,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1501690327646470349",
+        "dono": "419691121296277515",
+        "assumidostatus": false
+    },
+    "1501699217301962813": {
+        "nmfunc": "elite",
+        "seq": 506,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1501699229888807093",
+        "dono": "1028816366351962112",
+        "assumidostatus": false
+    },
+    "1501757053138505748": {
+        "nmfunc": "elite",
+        "seq": 510,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1501757069626441860",
+        "dono": "1483929937986584759",
+        "assumidostatus": false
+    },
+    "1502021408727761047": {
+        "nmfunc": "set",
+        "seq": 3180,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1502021417657434143",
+        "dono": "1207797405337124917",
+        "assumidostatus": false
+    },
+    "1502415313290133627": {
+        "nmfunc": "set",
+        "seq": 3210,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1502415421326754063",
+        "dono": "1416430323541086278",
+        "assumidostatus": false
+    },
+    "1502558283947315201": {
+        "nmfunc": "Solicitar Up",
+        "seq": 131,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1502558288490008689",
+        "dono": "1318705598740697109",
+        "assumidostatus": false
+    },
+    "1502558588168572928": {
+        "nmfunc": "Solicitar Up",
+        "seq": 132,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1502558592501547050",
+        "dono": "1140604445034545162",
+        "assumidostatus": false
+    },
+    "1502558763905847346": {
+        "nmfunc": "set",
+        "seq": 3255,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1502558770511745135",
+        "dono": "795861406549147688",
+        "assumidostatus": false
+    },
+    "1502559022169981030": {
+        "nmfunc": "set",
+        "seq": 3256,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1502559029548028026",
+        "dono": "1475659056336080917",
+        "assumidostatus": false
+    },
+    "1502561022165123123": {
+        "nmfunc": "set",
+        "seq": 3257,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1502561028649652316",
+        "dono": "703070490763198505",
+        "assumidostatus": false
+    },
+    "1502584973620809948": {
+        "nmfunc": "Parceria",
+        "seq": 15,
+        "emoji": "🤝",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1502584977064198185",
+        "dono": "1043905867004780637",
+        "assumidostatus": false
+    },
+    "1502730402597699608": {
+        "nmfunc": "set",
+        "seq": 3285,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1502730411569320110",
+        "dono": "816040946419761223",
+        "assumidostatus": true,
+        "assumido": "[Resp.R] Valentim weB"
+    },
+    "1503044993915420902": {
+        "nmfunc": "Suporte",
+        "seq": 79,
+        "emoji": "📞",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1503044998675959851",
+        "dono": "901508088199266364",
+        "assumidostatus": true,
+        "assumido": "[ G ] Azeitona weB"
+    },
+    "1503146930748788779": {
+        "nmfunc": "Solicitar Up",
+        "seq": 135,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1503146940479701034",
+        "dono": "1276962352721297464",
+        "assumidostatus": true,
+        "assumido": "[ Lider C. ] MarcaoX weB | 77588"
+    },
+    "1503800306180423801": {
+        "nmfunc": "Suporte",
+        "seq": 87,
+        "emoji": "📞",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1503800310521528472",
+        "dono": "922468179744292874",
+        "assumidostatus": false
+    },
+    "1504541991789137982": {
+        "nmfunc": "Solicitar Up",
+        "seq": 147,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1504541995899813949",
+        "dono": "1374418282018504745",
+        "assumidostatus": true,
+        "assumido": "[ G ] Azeitona weB"
+    },
+    "1504889955602792608": {
+        "nmfunc": "Solicitar Up",
+        "seq": 148,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1504889961109913770",
+        "dono": "492995523863642112",
+        "assumidostatus": false
+    },
+    "1505190105290244259": {
+        "nmfunc": "Solicitar Up",
+        "seq": 151,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1505190109723758664",
+        "dono": "502531699679428608",
+        "assumidostatus": false
+    },
+    "1505397517138001960": {
+        "nmfunc": "elite",
+        "seq": 574,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1505397521319727135",
+        "dono": "1476279976025391114",
+        "assumidostatus": false
+    },
+    "1505557595878981794": {
+        "nmfunc": "Solicitar Up",
+        "seq": 158,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1505557598836097214",
+        "dono": "480122127794569227",
+        "assumidostatus": true,
+        "assumido": "Valentina weB | 72793"
+    },
+    "1505635867006472272": {
+        "nmfunc": "elite",
+        "seq": 575,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1505635873407111178",
+        "dono": "432714033934761994",
+        "assumidostatus": false
+    },
+    "1505948419603300404": {
+        "nmfunc": "set",
+        "seq": 3707,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1505948437604990986",
+        "dono": "550602794709811237",
+        "assumidostatus": false
+    },
+    "1505978808858181652": {
+        "nmfunc": "Solicitar Up",
+        "seq": 162,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1505978812905554031",
+        "dono": "910613639583662150",
+        "assumidostatus": true,
+        "assumido": "Valentina weB | 72793"
+    },
+    "1506025501758853160": {
+        "nmfunc": "Suporte",
+        "seq": 108,
+        "emoji": "📞",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1506025512202404040",
+        "dono": "919708130131202109",
+        "assumidostatus": true,
+        "assumido": "[ G ] Azeitona weB"
+    },
+    "1506040863418220545": {
+        "nmfunc": "set",
+        "seq": 3719,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1506040872876114042",
+        "dono": "550602794709811237",
+        "assumidostatus": false
+    },
+    "1507089805744410745": {
+        "nmfunc": "elite",
+        "seq": 592,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1507089810202824804",
+        "dono": "692456376345165894",
+        "assumidostatus": false
+    },
+    "1507122109200203806": {
+        "nmfunc": "Solicitar Up",
+        "seq": 167,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1507122118813286490",
+        "dono": "1332593363366707293",
+        "assumidostatus": true,
+        "assumido": "Ana weB"
+    },
+    "1507194803631296663": {
+        "nmfunc": "elite",
+        "seq": 593,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1507194808702341140",
+        "dono": "278242921525018625",
+        "assumidostatus": false
+    },
+    "1511526129528213635": {
+        "nmfunc": "set",
+        "seq": 3883,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1511526140093661316",
+        "dono": "1334596985205821493",
+        "assumidostatus": false
+    },
+    "1511526738776031296": {
+        "nmfunc": "set",
+        "seq": 3884,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1511526748704211066",
+        "dono": "842497537050017792",
+        "assumidostatus": false
+    },
+    "1511533184201003150": {
+        "nmfunc": "elite",
+        "seq": 595,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1511533216165789819",
+        "dono": "973351819327701032",
+        "assumidostatus": false
+    },
+    "1511545848171855872": {
+        "nmfunc": "elite",
+        "seq": 596,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1511545855847436459",
+        "dono": "925499805952794695",
+        "assumidostatus": false
+    },
+    "1514399554261356565": {
+        "nmfunc": "set",
+        "seq": 3887,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1514399560737357945",
+        "dono": "1207458456261365864",
+        "assumidostatus": false
+    },
+    "1514482361520226485": {
+        "nmfunc": "set",
+        "seq": 3892,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1514482366020587611",
+        "dono": "899851681829892116",
+        "assumidostatus": false
+    },
+    "1514491608853250168": {
+        "nmfunc": "Solicitar Up",
+        "seq": 175,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1514491613127245927",
+        "dono": "865198074049724426",
+        "assumidostatus": false
+    },
+    "1514528777428799559": {
+        "nmfunc": "Solicitar Up",
+        "seq": 176,
+        "emoji": "➕",
+        "elite": false,
+        "isset": false,
+        "idmsglogs": "1514528782893977733",
+        "dono": "1398246422968537118",
+        "assumidostatus": false
+    },
+    "1517377670936268931": {
+        "nmfunc": "elite",
+        "seq": 609,
+        "emoji": "🎫",
+        "elite": true,
+        "isset": false,
+        "idmsglogs": "1517377674966732882",
+        "dono": "1274195318526841003",
+        "assumidostatus": false
+    },
+    "1517667161353621544": {
+        "nmfunc": "set",
+        "seq": 3909,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1517667167040966668",
+        "dono": "430084994187395072",
+        "assumidostatus": false
+    },
+    "1517912833550057565": {
+        "nmfunc": "set",
+        "seq": 3910,
+        "emoji": "🎫",
+        "elite": false,
+        "isset": true,
+        "idmsglogs": "1517912839833124865",
+        "dono": "1124820248965693552",
+        "assumidostatus": false
+    }
+}
